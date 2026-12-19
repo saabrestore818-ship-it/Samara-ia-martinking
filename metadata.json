@@ -1,0 +1,6 @@
+{
+  "name": "Samara IA Marketing",
+  "description": "Site oficial da Samara IA Marketing — assistente inteligente de marketing digital, vendas, estratégias comerciais e criação de conteúdo com respostas em texto e voz natural em português brasileiro.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
